@@ -1,4 +1,4 @@
-# Introducción:
+# Introducción
 
 En el Wiki del checkpoint 9 podrás encontrar qué es, que beneficios tiene, cuando lo utilizarás, porque lo utilizarás y algún ejemplo de cada una de estas preguntas:
 
