@@ -18,11 +18,11 @@ Señalar también que facilita el desarrollo de nuevas funcionalidades, ya que l
 
 ## Cuando lo utilizarás
 
-Siempre que exista la opción de producir un error. Links que no existen, tipos de datos incorrectos, 
+Siempre que exista la opción de producir un error inesperado. Links que no existen, tipos de datos incorrectos, en las llamadas a APIs, lecturas o escrituras de archivos, consultas a bases de datos, en las interacciones con el usuario (cuando el software depende de la entrada del usuario, es vital validar y gestionar los errores de manera adecuada para evitar que entradas sean incorrectas). 
 
-## Ejemplo
+## try-catch
 
-La sintaxis que se utiliza es el siguiente:
+La sintaxis de try-catch es el siguiente:
 
 ```
 try {
@@ -35,7 +35,7 @@ try {
 }
 ``` 
 
-### Ejemplo 1: Dividir por 0
+### Ejemplo: Dividir por 0
 
 ```
 function dividir(a, b) {
@@ -55,7 +55,9 @@ console.log(dividir(10, 2)); // Salida: 5
 console.log(dividir(10, 0)); // Salida: "Error: División por cero no permitida"
 ```
 
-### Ejemplo 2: Validación de Entradas
+## Ejemplos simples
+
+Para manejar errores predecibles, no críticos o comunes, no es necesario usar _try-catch_. Así que el código es más simple y directo. 
 
 ```
 function greet(name) {
@@ -68,6 +70,16 @@ function greet(name) {
 
 greet("Juan");  // Salida: "Hola, Juan!"
 greet(123);     // Salida: "Error: El nombre debe ser una cadena de texto"
+```
+
+```
+function dividir(a, b) {
+    if (b === 0) {
+        console.error("Error: División por cero no permitida");
+        return null;  // Retorna un valor por defecto o puedes manejarlo de otra manera
+    }
+    return a / b;
+}
 ```
 
 ## Recursos (accedidos el día 26/08/2024)
